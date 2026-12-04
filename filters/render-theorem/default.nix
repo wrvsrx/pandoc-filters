@@ -7,7 +7,6 @@ stdenvNoCC.mkDerivation {
   buildInputs = [
     (haskellPackages.ghcWithPackages (ps: with ps; [
       pandoc
-      base16-bytestring
       utf8-string
     ]))
   ];

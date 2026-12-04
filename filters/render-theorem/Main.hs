@@ -4,7 +4,6 @@
 {-# LANGUAGE NoFieldSelectors #-}
 
 import Control.Monad (unless, when)
-import Data.ByteString.Base16
 import Data.ByteString.UTF8 (fromString, toString)
 import Data.Default (def)
 import Data.Function ((&))

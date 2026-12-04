@@ -1,8 +1,9 @@
 {-# LANGUAGE OverloadedStrings #-}
+{-# LANGUAGE PackageImports #-}
 
 import Control.Monad (unless, when)
 import Crypto.Hash.SHA256 (hash)
-import Data.ByteString.Base16
+import "base16-bytestring" Data.ByteString.Base16 (encode)
 import Data.ByteString.UTF8 (fromString, toString)
 import Data.Default (def)
 import Data.Function ((&))
